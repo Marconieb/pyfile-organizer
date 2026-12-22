@@ -23,8 +23,8 @@ Review the preview before applying. The tool classifies by extension and does no
 
 ## Development
 ```bash
-python -m pip install -e . pytest
-pytest
+python -m pip install -e ".[test]"
+python -m pytest
 ```
 
 ## Roadmap
@@ -32,3 +32,7 @@ Configurable rules, recursive mode, collision policies, and undo manifests.
 
 ## License
 MIT. See [LICENSE](LICENSE).
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development and bug-report guidance.
