@@ -20,3 +20,11 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/Marconieb/pyfile-organizer"
+Repository = "https://github.com/Marconieb/pyfile-organizer"
+Issues = "https://github.com/Marconieb/pyfile-organizer/issues"
